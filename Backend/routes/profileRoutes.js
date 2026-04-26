@@ -1,0 +1,16 @@
+import express from "express";
+import {
+  createProfile,
+  getProfiles,
+  updateProfile,
+  deleteProfile
+} from "../controllers/profileController.js";
+
+const router = express.Router();
+
+router.post("/", createProfile);
+router.get("/", getProfiles);
+router.put("/:id", updateProfile);
+router.delete("/:id", deleteProfile);
+
+export default router;
